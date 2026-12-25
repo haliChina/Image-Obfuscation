@@ -91,6 +91,12 @@ JPEG 属于有损格式。重复处理、二次压缩、裁剪、缩放或平台
 ```text
 Image-Obfuscation/
 ├── index.html   # 界面、样式与全部变换逻辑
+├── assets/
+│   └── readme/
+│       ├── hero.svg
+│       ├── product-ui.webp
+│       └── workflow.svg
+├── .gitignore
 ├── README.md
 └── LICENSE
 ```
